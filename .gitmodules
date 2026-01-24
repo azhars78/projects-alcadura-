@@ -4,3 +4,7 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/farooque-Git/alcadura.git
+
+
+frontend/README.md
+backend/README.md
